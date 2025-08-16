@@ -1,0 +1,45 @@
+After 10 mins break
+
+Open your SharePoint site and we will try to add user to a Group by using Power Automate 
+
+Whenever a new item is added with a user column add that user to a SharePoint Group 
+
+Challenge: Delete a user from sharepoint group when the user is removed from the user column 
+
+Here is the step 
+
+To add users to a SharePoint group using the REST API, you'll typically use a POST request to the _api/web/sitegroups/getByName('<GroupName>')/users endpoint. The request body will include the user's LoginName in the __metadata section with the type SP.User. 
+Steps:
+1. Identify the SharePoint Group:
+Determine the name or ID of the SharePoint group you want to add users to. You can use the Group Name (e.g., "Members", "Owners", "Visitors") or its internal ID. 
+2. Locate the Users:
+Identify the users you want to add to the group. You'll need their LoginName (e.g., i:0#.f|membership|user@domain.com). 
+3. Construct the REST Request:
+Endpoint: Use the _api/web/sitegroups/getByName('<GroupName>')/users endpoint, replacing <GroupName> with the actual group name or ID. 
+Method: Use POST. 
+Headers: Include the required headers:
+X-HTTP-Method: POST 
+Accept: application/json;odata=verbose 
+Content-Type: application/json;odata=verbose 
+X-RequestDigest (Obtain this from the _api/site/GetSiteCredentials endpoint) 
+Body: Include a JSON object with the user's LoginName within the __metadata section:
+Code
+
+        {
+            "__metadata": {
+                "type": "SP.User"
+            },
+            "LoginName": "i:0#.f|membership|user@domain.com"
+        }
+Replace "i:0#.f|membership|user@domain.com" with the actual user's LoginName. 
+1. Send the Request:
+Execute the POST request. You should receive a 200 OK response if successful. 
+
+
+Delete User
+URI: _api/web/sitegroups/getByName('Demo Group')/users/getbyemail('UserEmail')
+method: "POST",  
+headers: { "X-HTTP-Method": "DELETE" },  
+
+
+

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHEMTREC Navigation</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            background-color: #000;
+            padding: 10px 20px;
+        }
+
+        .logo {
+            color: #FFD700;
+            /* Yellow color */
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style-type: none;
+            display: flex;
+            margin-left: auto;
+            /* Pushes nav links to the right */
+            padding: 0;
+        }
+
+        .nav-links li {
+            margin-right: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #FFD700;
+        }
+
+        .search-icon {
+            color: #fff;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">CHEMTREC<sup>®</sup></div>
+        <ul class="nav-links">
+            <li><a href="#">Who We Serve &#9662;</a></li>
+            <li><a href="#">Our Services &#9662;</a></li>
+            <li><a href="#">Resources &#9662;</a></li>
+            <li><a href="#">About CHEMTREC &#9662;</a></li>
+        </ul>
+        <div class="search-icon">&#128269;</div>
+    </nav>
+</body>
+
+</html>

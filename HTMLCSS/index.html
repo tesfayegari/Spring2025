@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Document</title>
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Sample Page</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#section1">About</a></li>
+                <li><a href="#section2">Gallery</a></li>
+                <li><a href="#section3">Contact</a></li>
+                <li><a href="https://google.com" target="_blank" rel="noopener">Google website</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="section1">
+            <h2>About</h2>
+            <p>This is a sample paragraph demonstrating the <strong>major HTML tags</strong> in use.</p>
+            <ol type="i">
+                <li>First item</li>
+                <li>Second item</li>
+                <li>Third item</li>
+                <li>Fourth item</li>
+            </ol>
+            <ul>
+                <li>Unordered item 1</li>
+                <li>Unordered item 2</li>
+            </ul>
+            <blockquote cite="https://www.example.com">
+                "This is a sample blockquote."
+            </blockquote>
+        </section>
+        <div>
+            <img width="24%"
+                src="https://thumbs.dreamstime.com/b/pierce-lake-evening-sunlight-illinois-east-shoreline-rock-cut-state-park-35713114.jpg?w=768"
+                alt="Sample Image">
+            <img width="24%"
+                src="https://thumbs.dreamstime.com/b/pierce-lake-evening-sunlight-illinois-east-shoreline-rock-cut-state-park-35713114.jpg?w=768"
+                alt="Sample Image">
+            <img width="24%"
+                src="https://thumbs.dreamstime.com/b/pierce-lake-evening-sunlight-illinois-east-shoreline-rock-cut-state-park-35713114.jpg?w=768"
+                alt="Sample Image">
+            <img width="24%"
+                src="https://thumbs.dreamstime.com/b/pierce-lake-evening-sunlight-illinois-east-shoreline-rock-cut-state-park-35713114.jpg?w=768"
+                alt="Sample Image">
+        </div>
+
+        <section id="section2">
+            <h2>Gallery</h2>
+            <figure>
+                <img src="https://thumbs.dreamstime.com/b/pierce-lake-evening-sunlight-illinois-east-shoreline-rock-cut-state-park-35713114.jpg?w=768"
+                    alt="Sample Image">
+                <figcaption>Sample Image Caption</figcaption>
+            </figure>
+            <div>
+                <p>Video 1</p>
+                <video width="400" controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+                <div>
+                    <iframe width="560" height="315"
+                    src="https://www.youtube-nocookie.com/embed/Xo-TvZ9N3BM?si=eEegMinfwgFzHz2s"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+            </div>
+            <table>
+                <caption>Sample Table</caption>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Item 1</td>
+                        <td>100</td>
+                    </tr>
+                    <tr>
+                        <td>Item 2</td>
+                        <td>200</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <div>Sample Table 2</div>
+        <table border="">
+            <tr>
+                <th>Name</th>
+                <th>Value</th>
+            </tr>
+            <tr>
+                <td>Item 1</td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td>Item 2</td>
+                <td>200</td>
+            </tr>
+        </table>
+        </section>
+
+
+        <section id="section3">
+            <h2>Contact</h2>
+            <div id="contact-form">
+                <label for="title">Title:</label>
+                <select name="title" id="title">
+                    <option value="mr">Mr.</option>
+                    <option value="ms">Ms.</option>
+                    <option value="dr">Dr.</option>
+                </select> <br>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="John Do ..."><br><br>               
+
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="email@email.com"><br><br>
+                <input type="password" name="password" id="password" placeholder="Password"><br><br>
+
+                <label for="email">Sex:</label><br>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="female">Female</label><br><br>
+
+                <label for="message">Message:</label><br>
+
+                <textarea id="message" name="message"></textarea><br><br>
+                <input type="checkbox" name="subscribe" id="subscribe">
+                <label for="subscribe">Subscribe to newsletter</label><br><br>
+
+                <button type="submit">Send</button><br>
+                <input type="submit" value="Send">
+            </div>
+        </section>
+    </main>
+
+    <aside>
+        <h3>Related Links</h3>
+        <ul>
+            <li><a href="https://www.example.com">Example.com</a></li>
+            <li><a href="https://www.w3schools.com">W3Schools</a></li>
+        </ul>
+    </aside>
+
+    <footer>
+        <p>&copy; 2025 Sample HTML Page. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+SharePoint REST API end points 
+
+entry point to SharePoint rest api is _api
+
+Ex. SiteURl/_api/web -> Information about the Web
+
+Get all SharePoint lists 
+SiteUrl/_api/web/lists
+
+Specific list example "Leave Tracking" list 
+SiteUrl/_api/web/lists/getbytitle('Leave Tracking')
+
+Get all items in SharePoint list example all items in 'Leave Tracking' list
+SiteUrl/_api/web/lists/getbytitle('Leave Tracking')/items
+
+To filter items by column name and value we use oData $filter
+example status equal to 'Denied'
+SiteUrl/_api/web/lists/getbytitle('Leave Tracking')/items?$filter=Status eq 'Denied'
+
+How to select specific column from items returned? Using oData $select
+
+example $select=Title,StartDate,EndDate,Status,ID
+
+SiteUrl/_api/Web/Lists/getbytitle('Leave Tracking')/items?$filter=Status eq 'Denied'&$select=Title,Status,StartDate,EndDate,ID
+
+Site Permission related APIs
+
+Get all SharePoint Group: 
+SiteUrl/_api/web/sitegroups
+
+To get a group called Demo Group using API
+SiteUrl/_api/web/sitegroups/getbyname('Demo Group')
+SiteUrl/_api/web/sitegroups/getbyname('Demo Group')/users lists all users in a group 
+
+
+Reference
+https://learn.microsoft.com/en-us/sharepoint/dev/sp-add-ins/get-to-know-the-sharepoint-rest-service?tabs=http
+
+https://learn.microsoft.com/en-us/sharepoint/dev/sp-add-ins/use-odata-query-operations-in-sharepoint-rest-requests
+
+
+
